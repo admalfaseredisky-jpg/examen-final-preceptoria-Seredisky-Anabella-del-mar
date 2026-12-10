@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:**https://gamma.app/docs/Convivencia-digital-y-abordaje-de-conflictos-ddprasma5lj4jaa
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
