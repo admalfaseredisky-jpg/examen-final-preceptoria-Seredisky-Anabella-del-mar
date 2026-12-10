@@ -49,7 +49,8 @@ Formar a los pares como mediadores.
 
 Trabajar con las familias, que hoy son la primera vía.
 
-Archivos: Hallazgo_2_encuesta_3A.docx y grafico_pregunta3.png
+Archivos: Hallazgo_2_encuesta_3A.docx y grafico_pregunta3.png<img width="1600" height="840" alt="image" src="https://github.com/user-attachments/assets/99fe2a30-b26b-4172-8ed6-ec4102dbbf75" />
+
 
 grafico_pregunta3.png
 
